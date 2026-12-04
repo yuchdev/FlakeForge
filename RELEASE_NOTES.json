@@ -1,5 +1,11 @@
 {
   "releases": {
+    "1.2.1": {
+      "release_notes": [
+        "Removed the inflexible release-saga pin: the dev extra now requires release-saga>=1.2.0 instead of ==1.2.0, so flakeforge[dev] can be installed alongside newer release-saga versions without a resolver conflict.",
+        "No changes to rules, CLI, API, configuration, exit codes or runtime dependencies since 1.2.0."
+      ]
+    },
     "1.2.0": {
       "release_notes": [
         "New opt-in fault telemetry: flakeforge check --telemetry-sink SPEC (stdout, logging, file:PATH JSON lines, sqlite:PATH, or a dotted custom sink) emits one structured event per finding or clean rule following the cross-tool fault-event contract; it never changes the report or the exit code, and a bad spec exits 2 before any file is checked. --generated-by-model ID stamps events with the generator model. Added the empty flakeforge[telemetry] extra and the fault_classes.md reference (ADR 0002).",

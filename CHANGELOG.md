@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+## 1.2.1
+
+- **Relaxed the `release-saga` dependency.** The `dev` extra now requires
+  `release-saga>=1.2.0` instead of the exact pin `==1.2.0`, so `flakeforge[dev]`
+  installs alongside newer `release-saga` versions without a resolver conflict.
+- No changes to rules, CLI, API, configuration, exit codes or runtime
+  dependencies since 1.2.0.
+
+## 1.2.0 and 1.1.0
+
 - **Internal: telemetry integration tests over `src/examples/`.** Every scenario
   under `src/examples/` now carries an `expected_telemetry.json` sidecar
   (expected finding count and per-rule breakdown), checked by the new
