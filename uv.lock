@@ -630,7 +630,7 @@ requires-dist = [
     { name = "matplotlib", specifier = ">=3.8" },
     { name = "pytest", marker = "extra == 'dev'" },
     { name = "pytest-cov", marker = "extra == 'dev'" },
-    { name = "release-saga", marker = "extra == 'dev'", specifier = "==1.2.0" },
+    { name = "release-saga", marker = "extra == 'dev'", specifier = ">=1.2.0" },
     { name = "ruff", marker = "extra == 'dev'" },
     { name = "twine", marker = "extra == 'dev'" },
 ]
